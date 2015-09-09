@@ -1,3 +1,22 @@
  * [React Documentation](http://facebook.github.io/react/)
  * [Relay & GraphQL for communicating to the server](https://facebook.github.io/relay/)
  * [Testing React apps with Webpack, Karma & Jasmine (rather than Jest) ](http://kentor.me/posts/testing-react-and-flux-applications-with-karma-and-webpack/)
+
+Falcor
+------
+Summary from http://netflix.github.io/falcor/starter/why-falcor.html:
+ * Created to tackle the problems of REST & RPC, neither of which were suitable for Netflix application architecture
+ * Uses the "One model _everywhere_" principle
+ * Models are essentially proxies to enable asynchronous lookups, similar to Backbone but allowing you to choose what parts to fetch from the server
+ * Falcor on the server:
+   * Single api endpoint
+   * Routing
+   * Model definitions/backing
+ * Falcor on the client:
+   * Model proxies
+   * Batching with idempotent operations
+   * Caching
+   * Path optimisation
+ * JSON graph:
+   * a JSON tree with symbolic links "like the unix filesystem" in order to remove duplicates
+   * uses array-like maps/objects in order to allow slicing and preservation keys
