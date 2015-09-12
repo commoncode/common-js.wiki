@@ -20,3 +20,5 @@ Summary from http://netflix.github.io/falcor/starter/why-falcor.html:
  * JSON graph:
    * a JSON tree with symbolic links "like the unix filesystem" in order to remove duplicates
    * uses array-like maps/objects in order to allow slicing and preservation keys
+   * allows for fine-grained resources
+ * Dynamic models assembled with "Virtual Models"
