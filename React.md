@@ -22,3 +22,9 @@ Summary from http://netflix.github.io/falcor/starter/why-falcor.html:
    * uses array-like maps/objects in order to allow slicing and preservation keys
    * allows for fine-grained resources
  * Dynamic models assembled with "Virtual Models"
+
+Relay
+-----
+ * Relay data requirements are declared using "containers": "higher order react components" that let other components "encode their data requirements"
+ * Uses GraphQL to query the server
+ * Similar to falcor, uses a single api endpoint and model schema definitions using json
