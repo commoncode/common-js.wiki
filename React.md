@@ -30,4 +30,5 @@ Relay
  * Or, in more generic software terms: containers are React component wrappers/decorators which add the data requirements in the form of a GraphQL query. The result can be used like a regular React component. Internally, the component being wrapped receives the data as props.
  * Uses GraphQL to query the server
  * Points of interest in understanding how to setup a GraphQL server: https://keywordbrain.com/blog/understanding-graphql-server/
+ * Play with relay!  http://facebook.github.io/relay/prototyping/playground.html
  * Similar to falcor, uses a single api endpoint and model schema definitions using json
