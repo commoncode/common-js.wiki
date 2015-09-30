@@ -32,3 +32,4 @@ Relay
  * Points of interest in understanding how to setup a GraphQL server: https://keywordbrain.com/blog/understanding-graphql-server/
  * Play with relay!  http://facebook.github.io/relay/prototyping/playground.html
  * Similar to falcor, uses a single api endpoint and model schema definitions using json
+ * http://red-badger.com/blog/2015/08/28/give-it-5-days-facebook-relay-and-graphql/
