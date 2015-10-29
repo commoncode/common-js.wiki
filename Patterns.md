@@ -1,3 +1,9 @@
+## In-situ editing
+
+**Pattern**: Save on enter or blur; Undo on escape
+
+When editing text in place either with a text input or by using contenteditable, using enter for save and escape for undo is a pattern that users will be familiar with.  Additionally, saving (and alternatively undoing) can be triggered on blur.
+
 ## POST to logout
 
 **Pattern**: Restrict logout URLs to POST only
