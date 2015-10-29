@@ -1,3 +1,5 @@
+TODO: SPA patterns, particularly those that orchestrate well with Django
+
 ## In-situ editing
 
 **Pattern**: Save on enter or blur; Undo on escape
