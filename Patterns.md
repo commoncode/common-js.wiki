@@ -1,5 +1,9 @@
 TODO: SPA patterns, particularly those that orchestrate well with Django
 
+## Input sanitation
+
+TODO: talk about validation, sanitation.  Especially wrt usernames & trimming whitespace.
+
 ## In-situ editing
 
 **Pattern**: Save on enter or blur; Undo on escape
