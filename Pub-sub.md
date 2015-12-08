@@ -1,0 +1,2 @@
+- *Always filter server publications*, for efficiency server side / over the wire.
+- *Always filter client queries*, because you can't be certain which subscriptions will be in effect.
