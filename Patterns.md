@@ -1,6 +1,6 @@
 TODO: SPA patterns, particularly those that orchestrate well with Django
 
-## Global error catching & report
+## Global error catching & reporting
 
 In one of our projects we found that globally catching exceptions & promise rejections and reporting to Sentry to be a suitable setup.  Catching unhandled promise rejections is achievable with Bluebird (something not yet a part of the ES-2015 standard).  Configuring fetch to throw detailed errors was also helpful with the reporting side by adding as much detail as possible to both the message and an `extra` property.
 
