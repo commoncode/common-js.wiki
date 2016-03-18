@@ -7,7 +7,7 @@ A collection of favourite libs, tools & coding style we use at Common Code to bu
 
 Patterns
 --------
-[Input Sanitation](./Patterns#Input Sanitation)
+[Input Sanitation](./Patterns#input-sanitation)
 
 Topics to add:
 --------------
