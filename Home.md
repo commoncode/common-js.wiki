@@ -3,11 +3,15 @@ CommonJS
 
 A collection of favourite libs, tools & coding style we use at Common Code to build awesome JS apps.
 
-[[toc]]
+[[Patterns]]
+------------
+ * [Input Sanitation](./Patterns#input-sanitation)
+ * [In-situ editing](./Patterns#in-situ-editing)
+ * [POST to logout](./Patterns#post-to-logout)
 
-Patterns
---------
-[Input Sanitation](./Patterns#input-sanitation)
+[[Snippets]]
+------------
+ * [Global error catching & reporting](./Snippets#global-error-catching--reporting)
 
 Topics to add:
 --------------
