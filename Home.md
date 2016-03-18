@@ -13,6 +13,10 @@ A collection of favourite libs, tools & coding style we use at Common Code to bu
 ------------
  * [Global error catching & reporting](./Snippets#global-error-catching--reporting)
 
+[[Tips]]
+--------
+ * [NPM](./Tips#npm)
+
 Topics to add:
 --------------
 
