@@ -5,7 +5,7 @@ A collection of favourite libs, tools & coding style we use at Common Code to bu
 
 [[Patterns]]
 ------------
- * [Input Sanitation](./Patterns#input-sanitation)
+ * [Input sanitation](./Patterns#input-sanitation)
  * [In-situ editing](./Patterns#in-situ-editing)
  * [POST to logout](./Patterns#post-to-logout)
 
