@@ -9,7 +9,7 @@ require('babel-runtime/core-js/promise').default = require('bluebird');
 // force bluebird for any libraries, like fetch
 window.Promise = require('bluebird');
 
-// force fetch polyfill in order to use bluebird, chrome's fetch also does show post data in devtools
+// force fetch polyfill in order to use bluebird, chrome's fetch also doesn't show post data in devtools
 // window.fetch = require(...) doesn't seem to work?
 self.fetch = null;
 require('isomorphic-fetch');
