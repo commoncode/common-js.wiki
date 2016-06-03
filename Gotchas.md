@@ -1,7 +1,7 @@
 Keyboard Accessible Anchors
 ---------------------------
 
-Adding `tabIndex` in order to avoid `href="#"` like so:
+Adding `tabindex` in order to avoid `href="#"` like so:
 
 ```html
 <a tabindex="0" onclick="…">Some interesting link</a>
