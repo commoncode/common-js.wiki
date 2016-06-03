@@ -17,6 +17,9 @@ A collection of favourite libs, tools & coding style we use at Common Code to bu
 --------
  * [NPM](./Tips#npm)
 
+[[Gotchas]]
+ * [Gotchas](./Gotchas#keyboard-accessible-anchors)
+
 Topics to add:
 --------------
 
