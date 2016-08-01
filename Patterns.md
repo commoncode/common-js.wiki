@@ -17,3 +17,5 @@ When editing text in place either with a text input or by using contenteditable,
 **Reasoning**: This is a relatively new pattern used to avoid inadvertant logouts that may come with optimistic page fetching and also falls in line with consistent GET vs POST semantics
 
 This technique is relatively easy to implement by using a simple form appropriate action & method set: `<form action="/logout/url" method="POST">`.  The form's submit button can be styled to look like a link, button or drop down menu item relatively easy and works with popular CSS frameworks like Bootstrap.
+
+NOTE: A page request via form submission may be the safest way to logout and clear all user data rather than relying on selectively clearing application state stores after an XHR logout.
