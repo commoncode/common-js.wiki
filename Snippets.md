@@ -36,3 +36,25 @@ if (process.env.PRODUCTION_MODE) {
     });
 }
 ```
+
+## Auto vendor chunk with webpack
+
+This little snippet is the recommended method from the author of webpack:
+
+```
+const webpackConfig = {
+  entry: { main: './app.js' },
+  output: { 
+    filename: '[name].js',
+    chunkFilename: '[name]-[chunkhash].js', 
+  },
+  plugins: [
+    new webpack.optimize.CommonsChunkPlugin({
+      name: 'vendor',
+      minChunks: ({ resource }) => /node_modules/.test(resource),
+    })
+  ]
+}
+```
+
+Ref: https://github.com/webpack/webpack/issues/2372#issuecomment-213149173
