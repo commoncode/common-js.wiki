@@ -41,7 +41,7 @@ if (process.env.PRODUCTION_MODE) {
 
 This little snippet is the recommended method from the author of webpack:
 
-```
+```js
 const webpackConfig = {
   entry: { main: './app.js' },
   output: { 
