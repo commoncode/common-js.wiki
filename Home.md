@@ -12,6 +12,7 @@ A collection of favourite libs, tools & coding style we use at Common Code to bu
 [[Snippets]]
 ------------
  * [Global error catching & reporting](./Snippets#global-error-catching--reporting)
+ * [Auto vendor chunking with webpack](./Snippets#auto-vendor-chunk-with-webpack)
 
 [[Tips]]
 --------
