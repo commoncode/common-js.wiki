@@ -1,1 +1,1 @@
-todo
+Agenda https://github.com/commoncode/common-js/issues/2
