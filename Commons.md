@@ -1,1 +1,1 @@
-https://github.com/commoncode/common-js/issues/1
+Welcome https://github.com/commoncode/common-js/issues/1
