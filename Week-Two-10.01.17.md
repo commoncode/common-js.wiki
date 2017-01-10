@@ -17,3 +17,4 @@ Attendees:
 + Andrew
 + Daryl
 + Justin Arul
++ David
