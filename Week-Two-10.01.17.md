@@ -1,3 +1,5 @@
+https://github.com/commoncode/common-js/issues/4
+
 Attendees: 
 + Mark
 + Mitch
