@@ -5,10 +5,10 @@ Attendees:
 + Mitch
 + Chakra
 + Jemi
-+ Eziekel
++ Ezekiel
 + Darren
 + Alex
-+ AFD Dude
++ Stan (AFD)
 + Bethany
 + Benjamin L
 + Simeon
