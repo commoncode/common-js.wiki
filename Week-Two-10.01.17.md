@@ -18,5 +18,5 @@ Attendees:
 + Ash
 + Andrew
 + Daryl
-+ Justin Arul
++ Justin A
 + David
