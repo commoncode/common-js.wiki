@@ -11,3 +11,6 @@ https://github.com/commoncode/common-js/issues/6
 + Simeon
 + Mitch
 + Daryl
+
+### Resources
++ https://github.com/davezuko/react-redux-starter-kit
