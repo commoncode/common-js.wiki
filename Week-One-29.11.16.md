@@ -1,6 +1,7 @@
-Agenda https://github.com/commoncode/common-js/issues/2
+### Agenda
+https://github.com/commoncode/common-js/issues/2
 
-Attendees:
+### Attendees
 + Bethany
 + Darren
 + Fabio
