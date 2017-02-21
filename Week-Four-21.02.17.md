@@ -9,6 +9,7 @@ https://github.com/commoncode/common-js/issues/8
 + Mork
 + Darren
 + Simeon
++ Mitch
 
 ### Resources
 + https://developers.google.com/protocol-buffers/
